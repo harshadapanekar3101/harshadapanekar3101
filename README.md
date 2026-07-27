@@ -2,9 +2,8 @@
 
 <img src="assets/ai-image.png" alt="Anime">
 
-I’m a React Developer passionate about building interactive, scalable, and high-performing web applications.  
-I love creating seamless user experiences and writing clean, reusable code using modern JavaScript frameworks. 
-Currently exploring React, Next.js, TypeScript, Tailwind CSS, and front-end performance optimization.  
+I’m a DevOps & Cloud Enthusiast passionate about automating infrastructure, scaling applications, and learning modern cloud-native technologies.
+Currently exploring Kubernetes, Terraform, AWS, Docker, and CI/CD pipelines.
 
 ---
 
